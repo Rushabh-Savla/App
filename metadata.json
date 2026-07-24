@@ -1,0 +1,6 @@
+{
+  "name": "Campus Notice Board",
+  "description": "Native Android Campus Notice Board application project with Kotlin code, XML layouts, Firebase setup, and interactive web simulator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

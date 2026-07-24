@@ -1,0 +1,5 @@
+<resources>
+    <!-- Student ID: STU12345678 -->
+    <string name="app_name">Campus Notice Board</string>
+    <string name="student_id_label">Student ID: STU12345678</string>
+</resources>
